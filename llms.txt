@@ -1,0 +1,25 @@
+# Stack Blaze
+
+> Blocks slide across the sky. Tap at the right moment to drop them and stack your tower. Land a perfect drop for a combo, miss the edge and it gets sliced off.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.balkrishna.stackblaze
+
+## Features
+- One tap: Pick it up in two seconds. Every run restarts instantly.
+- Combo chains: Perfect drops regrow your tower and play rising chimes.
+- Eight themes: Spectrum, Candy, Neon, Sunset, Ocean, Forest, Gold and Galaxy, unlocked with coins.
+- Your choice: Optional rewarded videos keep a run going. They are never required.
+
+## Questions
+- Is Stack Blaze free? Yes. Stack Blaze is free to play, with optional ads and rewarded videos that are never required.
+- How do I play Stack Blaze? Tap to drop the sliding block onto the tower. A perfect drop builds your combo, an off-centre drop slices the block down, and a complete miss ends the run.
+- What can I unlock? Eight colour themes: Spectrum, Candy, Neon, Sunset, Ocean, Forest, Gold and Galaxy, bought with the coins you earn.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/Stack_Blaze/privacy.html)
+- [Terms](https://balkrishnagames.github.io/Stack_Blaze/terms.html)
+- [Delete account](https://balkrishnagames.github.io/Stack_Blaze/delete-account.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
